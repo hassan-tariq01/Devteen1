@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Manufacturing dashboard illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1">
+      <stop offset="0%" stop-color="#b6f09c"/>
+      <stop offset="100%" stop-color="#8ee5b1"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" rx="28" fill="#0f3737"/>
+  <rect x="60" y="60" width="1080" height="680" rx="22" fill="#102a2a" stroke="#2b5f60"/>
+  <rect x="100" y="110" width="200" height="16" rx="8" fill="#cfeee2" opacity=".7"/>
+  <rect x="100" y="150" width="320" height="10" rx="5" fill="#cfeee2" opacity=".4"/>
+  <rect x="100" y="176" width="540" height="10" rx="5" fill="#cfeee2" opacity=".3"/>
+  <rect x="100" y="220" width="1000" height="420" rx="16" fill="url(#bg)" opacity=".2"/>
+  <g opacity=".9">
+    <circle cx="260" cy="360" r="56" fill="#0b2f30" stroke="#2b5f60"/>
+    <path d="M260 320v80M220 360h80" stroke="#8ee5b1" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <g>
+    <rect x="760" y="260" width="280" height="160" rx="14" fill="#0b2f30" stroke="#2b5f60"/>
+    <rect x="780" y="280" width="120" height="14" rx="7" fill="#b6f09c"/>
+    <rect x="780" y="306" width="200" height="10" rx="5" fill="#b6f09c" opacity=".6"/>
+    <rect x="780" y="330" width="160" height="10" rx="5" fill="#b6f09c" opacity=".4"/>
+  </g>
+</svg>

@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ProManu — Modern Manufacturing Platform</title>
+  <meta name="description" content="Efficient and integrated manufacturing platform — services, analytics, and automation in one place." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container nav">
+      <a class="brand" href="#top">
+        <span class="logo-circle" aria-hidden="true">◆</span>
+        <span class="brand-name">ProManu</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="menu">☰</button>
+        <ul id="menu" class="menu">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#integrations">Integrations</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn-outline" href="#cta">Get Demo</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero section-pad">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <div class="pill">
+          <span class="dot"></span> Latest Technology
+        </div>
+        <h1>The Future of Manufacturing with <span class="highlight">Latest Technology</span></h1>
+        <p class="lead">Boost your business productivity with our unified platform — plan, monitor, and optimize your production workflow in real-time.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#cta">Start Free</a>
+          <a class="btn btn-ghost" href="#features">Learn more</a>
+        </div>
+        <div class="trust">
+          <div class="stars" aria-label="Rated 4.9 out of 5">★★★★★</div>
+          <span>Trusted by 100+ manufacturers</span>
+       
+        </div>
+      <div class="hero-cards">
+        <div class="stat-card">
+          <div class="icon">📊</div>
+          <div>
+            <div class="stat">100+</div>
+            <div class="sub">Projects shipped</div>
+          </div>
+        </div>
+        <div class="image-card">
+          <img src="https://images.unsplash.com/photo-1581091226825-c6a86f93b9b5?auto=format&fit=crop&w=1200&q=60" alt="Modern manufacturing control dashboard with machines" loading="lazy" referrerpolicy="no-referrer" width="1200" height="800" onerror="this.onerror=null; this.src='assets/hero.svg';" />
+        </div>
+        <div class="kpi-card">
+          <div class="kpi">15%+</div>
+          <div class="sub">Avg. cost reduction</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feature Highlights (now dark like Benefits) -->
+  <section id="features" class="services section-pad">
+    <div class="container">
+      <h2>Efficient and Integrated Manufacturing Services</h2>
+      <p class="section-lead">Everything you need to run modern production — tightly integrated and optimized.</p>
+      <div class="grid-4 dark-cards">
+        <article class="service-card">
+          <div class="f-icon">🧭</div>
+          <h3>Production & Scheduling</h3>
+          <p>Plan capacity, assign tasks, and balance workloads with drag-and-drop simplicity.</p>
+        </article>
+        <article class="service-card">
+          <div class="f-icon">⚙️</div>
+          <h3>Machine Monitoring</h3>
+          <p>Real-time utilization and predictive maintenance with smart alerts.</p>
+        </article>
+        <article class="service-card">
+          <div class="f-icon">🔒</div>
+          <h3>Quality Control</h3>
+          <p>Automated checks, digital traceability, and non-conformance workflows.</p>
+        </article>
+        <article class="service-card">
+          <div class="f-icon">📈</div>
+          <h3>Analytics</h3>
+          <p>Out-of-the-box dashboards and exportable reports for stakeholders.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits -->
+  <section id="benefits" class="benefits section-pad">
+    <div class="container grid-2 b-grid">
+      <div class="b-image">
+        <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=1200&q=60" alt="Analytics dashboard improving efficiency" loading="lazy" />
+      </div>
+      <div class="b-copy">
+        <h2>Key Benefits of Our System for Your Business Efficiency</h2>
+        <p class="section-lead left">Turn operational data into continuous improvement. Reduce downtime, increase yield, and ship faster.</p>
+        <ul class="checklist">
+          <li>Real-time performance KPIs and alerts</li>
+          <li>Predictive maintenance to prevent failures</li>
+          <li>Digital quality checks and traceability</li>
+          <li>Role-based access and audit logs</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" class="pricing section-pad">
+    <div class="container">
+      <div class="pricing-head">
+        <h2>Tailored Plans for Your Manufacturing Scale</h2>
+        <p class="section-lead">Choose monthly or annual billing. Save 15% with annual.</p>
+        <div class="billing-toggle" role="group" aria-label="Billing toggle">
+          <button class="toggle active" data-billing="monthly">Monthly</button>
+          <button class="toggle" data-billing="annual">Annual <span class="save">-15%</span></button>
+        </div>
+      </div>
+
+      <div class="grid-3 pricing-grid">
+        <article class="price-card">
+          <h3>Starter</h3>
+          <p class="p">For small workshops getting organized</p>
+          <div class="price" data-monthly="$49" data-annual="$42">$49</div>
+          <ul class="list">
+            <li>Up to 10 users</li>
+            <li>Live dashboards</li>
+            <li>Email support</li>
+          </ul>
+          <a href="#cta" class="btn btn-ghost block">Get started</a>
+        </article>
+        <article class="price-card highlighted">
+          <div class="badge">Popular</div>
+          <h3>Growth</h3>
+          <p class="p">Best for scaling factories</p>
+          <div class="price" data-monthly="$99" data-annual="$84">$99</div>
+          <ul class="list">
+            <li>Unlimited users</li>
+            <li>Predictive maintenance</li>
+            <li>Priority support</li>
+          </ul>
+          <a href="#cta" class="btn btn-primary block">Start trial</a>
+        </article>
+        <article class="price-card">
+          <h3>Enterprise</h3>
+          <p class="p">Advanced security and support</p>
+          <div class="price" data-monthly="Custom" data-annual="Custom">Custom</div>
+          <ul class="list">
+            <li>SAML/SSO</li>
+            <li>Dedicated CSM</li>
+            <li>Custom integrations</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline block">Contact sales</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Integrations -->
+  <section id="integrations" class="integrations section-pad">
+    <div class="container">
+      <div class="grid-2 i-grid">
+        <div>
+          <h2>Empowering Top Companies with Seamless integrations</h2>
+          <p class="section-lead">Connect your stack in minutes — ERPs, PLCs, spreadsheets, and more.</p>
+          <ul class="checklist">
+            <li>Zapier, Make, Power Automate</li>
+            <li>QuickBooks, Xero, Odoo</li>
+            <li>REST & Webhooks</li>
+          </ul>
+        </div>
+        <div aria-label="Integration diagram" class="integration-illustration">
+          <img src="https://images.unsplash.com/photo-1556157382-97eda2d62296?auto=format&fit=crop&w=1200&q=60" alt="Connected apps and systems diagram representing seamless integrations" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="cta" class="cta section-pad services-cta">
+    <div class="container cta-inner">
+      <h2>From Idea to Production in Days</h2>
+      <p class="section-lead">Get your personalized walkthrough and see how ProManu fits your factory.</p>
+      <form class="cta-form" onsubmit="return false;">
+        <input type="email" placeholder="Work email" aria-label="Email" required />
+        <button class="btn btn-primary" type="submit">Book a demo</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand brand-footer" href="#top">
+          <span class="logo-circle" aria-hidden="true">◆</span>
+          <span class="brand-name">ProManu</span>
+        </a>
+        <p class="muted">A modern platform for efficient, integrated manufacturing.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#integrations">Integrations</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#top">About</a></li>
+          <li><a href="#">Careers</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#">Docs</a></li>
+          <li><a href="#">Status</a></li>
+          <li><a href="#">Privacy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <small>© <span id="year"></span> ProManu Inc. All rights reserved.</small>
+      <a class="to-top" href="#top" aria-label="Back to top">↑</a>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
